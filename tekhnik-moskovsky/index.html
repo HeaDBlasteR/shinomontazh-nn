@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Техник — автосервис и шиномонтаж в Московском районе</title>
+<meta name="description" content="Автосервис в Московском районе: ремонт ходовой, замена масла и колодок, кузовной ремонт, мойка и химчистка. Есть мойка шин.">
+<meta property="og:title" content="Техник — автосервис и шиномонтаж в Московском районе">
+<meta property="og:description" content="Автосервис в Московском районе: ремонт ходовой, замена масла и колодок, кузовной ремонт, мойка и химчистка. Есть мойка шин.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://headblaster.github.io/shinomontazh-nn/tekhnik-moskovsky/">
+<meta property="og:image" content="https://headblaster.github.io/shinomontazh-nn/tekhnik-moskovsky/img/hero.jpg">
+<meta name="theme-color" content="#0d0f12">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230d0f12' stroke='%23ffc400' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ffc400'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root {
+  --bg: #0d0f12;
+  --bg-2: #13161b;
+  --card: #181c22;
+  --card-2: #1f242c;
+  --line: #2a3039;
+  --text: #f1f2f4;
+  --text-2: #c9ccd2;
+  --muted: #8d939d;
+  --accent: #ffc400;
+  --accent-dark: #e0ab00;
+  --accent-soft: rgba(255, 196, 0, .12);
+  --ok: #5fdc93;
+  --bad: #ff8f86;
+  --radius: 16px;
+  --gap: 16px;
+  --head: "Oswald", "Arial Narrow", system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.55 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  padding-bottom: calc(84px + env(safe-area-inset-bottom));
+}
+
+a { color: inherit; }
+img { max-width: 100%; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 var(--gap); }
+
+/* Demo strip */
+.demo-bar {
+  background: #2b2414;
+  color: #f3d98a;
+  font-size: 13px;
+  line-height: 1.35;
+  text-align: center;
+  padding: 7px var(--gap);
+  border-bottom: 1px solid #3d3319;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 0 28px;
+  background:
+    repeating-linear-gradient(115deg, rgba(255,255,255,.025) 0 14px, transparent 14px 28px),
+    var(--bg-2);
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.hero.has-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(13,15,18,.15) 0%, rgba(13,15,18,.35) 40%, rgba(13,15,18,.85) 78%, var(--bg) 100%),
+    linear-gradient(90deg, rgba(13,15,18,.7) 0%, rgba(13,15,18,.05) 75%);
+}
+.hero.has-photo h1,
+.hero.has-photo .tagline,
+.hero.has-photo .phone-line,
+.hero.has-photo .address-line { text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.hero-inner { position: relative; z-index: 2; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.chip-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  background: rgba(255,255,255,.1);
+  color: var(--text-2);
+  backdrop-filter: blur(6px);
+}
+.chip-tag:first-child { background: var(--accent); color: #15171a; }
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--head);
+  font-weight: 700;
+  font-size: 44px;
+  line-height: 1.02;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.tagline {
+  max-width: 34em;
+  margin: 14px 0 0;
+  color: var(--text-2);
+  font-size: 17px;
+}
+
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.1);
+  backdrop-filter: blur(6px);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.badge svg { width: 15px; height: 15px; flex: none; }
+.badge-rating svg { color: var(--accent); }
+.badge-status[hidden] { display: none; }
+.badge-status::before {
+  content: "";
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 25%, transparent);
+}
+.badge-status.is-open { color: var(--ok); }
+.badge-status.is-closed { color: var(--bad); }
+.badge-status.is-soon { color: var(--accent); }
+
+.actions { display: grid; gap: 10px; margin-top: 22px; }
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.btn svg { width: 19px; height: 19px; flex: none; }
+.btn-primary { background: var(--accent); color: #15171a; }
+.btn-primary:hover { background: #ffd033; }
+.btn-primary:active { background: var(--accent-dark); transform: scale(.98); }
+.btn-ghost { background: rgba(13,15,18,.35); color: #fff; border-color: rgba(255,255,255,.35); backdrop-filter: blur(6px); }
+.btn-ghost:hover { border-color: #fff; }
+.btn-dark { background: var(--card-2); color: var(--text); border-color: var(--line); }
+.btn-dark:hover { border-color: var(--accent); }
+
+.phone-line {
+  display: inline-block;
+  margin-top: 18px;
+  font-family: var(--head);
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-decoration: none;
+}
+.address-line { margin: 4px 0 0; color: var(--text-2); font-size: 14px; }
+
+/* Photo strip under the hero */
+.hero-gallery {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 10px var(--gap); /* room for the hover lift inside the scroll box */
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.hero-gallery::-webkit-scrollbar { display: none; }
+.shot {
+  flex: 0 0 82%;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--card);
+  scroll-snap-align: center;
+  cursor: zoom-in;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto; /* the height attribute is only for layout reservation */
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.shot:hover,
+.shot:focus-visible {
+  transform: translateY(-4px) scale(1.03);
+  border-color: var(--accent);
+  box-shadow: 0 14px 30px rgba(0,0,0,.5), 0 0 0 1px var(--accent);
+  outline: none;
+  position: relative;
+  z-index: 1;
+}
+.hero-gallery.is-single .shot { flex-basis: 100%; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 56px 12px;
+  background: rgba(5,6,8,.92);
+  backdrop-filter: blur(4px);
+}
+.lightbox[hidden] { display: none; }
+.lightbox img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.6);
+}
+.lb-btn {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px; height: 46px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  background: rgba(24,28,34,.85);
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lb-btn:hover { border-color: var(--accent); color: var(--accent); }
+.lb-close { top: 10px; right: 12px; }
+.lb-prev { left: 12px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 12px; top: 50%; transform: translateY(-50%); }
+.lb-count { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; color: var(--muted); font-size: 14px; }
+body.lb-open { overflow: hidden; }
+
+/* Sections */
+.section { padding: 48px 0 0; }
+.section-alt { background: var(--bg-2); padding-bottom: 48px; margin-top: 48px; }
+.section-alt + .section { padding-top: 48px; }
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--accent); }
+.section h2 {
+  margin: 0 0 20px;
+  font-family: var(--head);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+.muted { color: var(--muted); }
+.note { margin: 14px 0 0; color: var(--muted); font-size: 13px; }
+.note a { color: var(--accent); }
+
+/* Service cards */
+/* minmax(0, 1fr): long words must not push a column wider than half the screen */
+.svc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.svc {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-height: 124px;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  outline: none;
+  cursor: default;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease, background .18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.svc-group {
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+.svc-name { font-size: 15px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; hyphens: auto; }
+.svc-price {
+  margin-top: auto;
+  padding-top: 8px;
+  font-family: var(--head);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.svc-price.is-ask { font-family: inherit; font-size: 13px; font-weight: 500; color: var(--muted); }
+.svc-tire { border-color: #4a3f1c; }
+.svc:hover,
+.svc:focus,
+.svc.is-active {
+  transform: translateY(-4px) scale(1.03);
+  border-color: var(--accent);
+  background: var(--card-2);
+  box-shadow: 0 14px 30px rgba(0,0,0,.45), 0 0 0 1px var(--accent);
+  position: relative;
+  z-index: 1;
+}
+
+.more { margin-top: 10px; }
+.more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  list-style: none;
+  transition: border-color .15s ease;
+}
+.more > summary:hover { border-color: var(--accent); }
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; }
+.more[open] > summary { margin-bottom: 10px; }
+.more[open] > summary::after { content: "−"; }
+.more[open] .more-closed, .more:not([open]) .more-open { display: none; }
+
+/* Praise */
+.praise { display: grid; gap: 12px; }
+.praise .card { position: relative; }
+.praise-num {
+  display: block;
+  margin-bottom: 10px;
+  font-family: var(--head);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--accent);
+}
+.praise h3 { margin: 0 0 6px; font-size: 17px; }
+.praise p { margin: 0; color: var(--text-2); font-size: 15px; }
+
+/* Reviews */
+.reviews { display: grid; gap: 12px; }
+.rating-card { display: flex; flex-direction: column; justify-content: center; }
+.rating-card strong {
+  font-family: var(--head);
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 1;
+}
+.stars { display: flex; gap: 2px; margin: 8px 0 6px; color: var(--accent); }
+.stars svg { width: 20px; height: 20px; }
+.rating-card a { color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; }
+.rating-card p { margin: 12px 0 0; color: var(--text-2); font-size: 15px; }
+.quotes { display: grid; gap: 10px; }
+.quote { display: flex; flex-direction: column; padding: 16px 18px; }
+.quote .stars { margin: 0 0 10px; }
+.quote .stars svg { width: 16px; height: 16px; }
+/* Reviews are verbatim: "быстро,качественно,вежливо" without spaces must still wrap */
+.quote p { margin: 0; color: var(--text-2); font-size: 15px; white-space: pre-line; overflow-wrap: anywhere; }
+.reviews > *, .quotes > * { min-width: 0; }
+.quote-date { margin-top: auto; padding-top: 12px; color: var(--muted); font-size: 12px; }
+
+/* About */
+.about p { margin: 0; color: var(--text-2); font-size: 17px; }
+
+/* Hours */
+.hours { list-style: none; margin: 0; padding: 0; }
+.hours li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.hours li:first-child { border-top: 0; padding-top: 0; }
+.hours li:last-child { padding-bottom: 0; }
+.hours li.is-today { color: var(--accent); font-weight: 700; }
+.hours li.is-today .day::after { content: " · сегодня"; color: var(--muted); font-weight: 400; }
+
+/* Contacts */
+.contacts { display: grid; gap: 16px; }
+.address-big {
+  margin: 0;
+  font-family: var(--head);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+.contact-label {
+  margin: 18px 0 6px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.phones a { display: block; font-size: 19px; font-weight: 700; text-decoration: none; line-height: 1.6; }
+.phones a:hover { color: var(--accent); }
+.messengers { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color .15s ease;
+}
+.chip:hover { border-color: var(--accent); }
+.contacts .btn { margin-top: 20px; }
+.map {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+  min-height: 300px;
+}
+.map iframe { display: block; width: 100%; height: 100%; min-height: 300px; border: 0; }
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 30px 18px;
+  background:
+    radial-gradient(120% 140% at 50% 0%, var(--accent-soft), transparent 60%),
+    var(--card);
+  border-color: #4a3f1c;
+}
+.cta p { margin: 0 0 18px; font-family: var(--head); font-size: 24px; font-weight: 500; line-height: 1.25; }
+.cta .btn { display: inline-flex; }
+
+/* Footer */
+.footer { padding: 48px 0 28px; color: var(--muted); font-size: 13px; }
+.footer p { margin: 0 0 8px; }
+
+/* Floating call (mobile) */
+.float-call {
+  position: fixed;
+  left: 12px; right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  z-index: 10;
+  box-shadow: 0 10px 28px rgba(0,0,0,.55);
+  transition: transform .2s ease, opacity .2s ease;
+}
+.float-call.is-hidden { transform: translateY(140%); opacity: 0; pointer-events: none; }
+
+@media (min-width: 768px) {
+  body { padding-bottom: 0; }
+  .hero { padding: 72px 0 40px; }
+  .hero h1 { font-size: 76px; max-width: 12em; }
+  .tagline { font-size: 19px; }
+  .actions { grid-template-columns: repeat(2, max-content); }
+  .hero-gallery {
+    max-width: 1080px;
+    margin: 40px auto 0;
+    overflow: visible;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .shot { width: 100%; }
+  .lightbox { padding: 40px 80px; }
+  .section { padding-top: 72px; }
+  .section-alt { padding-bottom: 72px; margin-top: 72px; }
+  .section-alt + .section { padding-top: 72px; }
+  .section h2 { font-size: 44px; }
+  .svc-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .praise { grid-template-columns: repeat(3, 1fr); }
+  .reviews { grid-template-columns: minmax(220px, 1fr) 2.4fr; align-items: start; }
+  .quotes { grid-template-columns: 1fr 1fr; }
+  .contacts { grid-template-columns: 1fr 1.3fr; gap: 32px; }
+  .map, .map iframe { min-height: 380px; }
+  .float-call { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Демо-концепт. Не официальный сайт. Удалим по первой просьбе</div>
+
+<header class="hero has-photo">
+  <img class="hero-bg" src="img/hero.jpg" alt="" fetchpriority="high">
+  <div class="wrap hero-inner">
+    <div class="chips"><span class="chip-tag">Автосервис и шиномонтаж</span><span class="chip-tag">Московский район</span></div>
+    <h1>Техник</h1>
+    <p class="tagline">Ходовая, тормоза, масло и кузов в одном месте</p>
+    <div class="badges">
+      <a class="badge badge-rating" href="#reviews"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>4,7 · 46 оценок</a>
+      <span class="badge badge-status" hidden></span>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="tel:+78312621560"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Позвонить</a>
+      <a class="btn btn-ghost" href="https://yandex.ru/maps/?rtext=~56.333802,43.919481&amp;rtt=auto" target="_blank" rel="nofollow noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Маршрут</a>
+    </div>
+    <div><a class="phone-line" href="tel:+78312621560">+7 831 262-15-60</a></div>
+    <p class="address-line">Нижний Новгород, Народная улица, 41в</p>
+  </div>
+  <div class="hero-gallery"><button class="shot" type="button" data-full="img/1-full.jpg" aria-label="Открыть фото 1"><img src="img/1.jpg" alt="Техник" loading="lazy" width="800" height="600"></button><button class="shot" type="button" data-full="img/2-full.jpg" aria-label="Открыть фото 2"><img src="img/2.jpg" alt="Техник" loading="lazy" width="800" height="600"></button></div>
+</header>
+
+<main>
+<section class="section" id="services"><div class="wrap"><p class="eyebrow">Услуги</p><h2>Чем поможем</h2><div class="svc-grid"><div class="svc svc-tire" tabindex="0"><span class="svc-group">Шиномонтаж</span><span class="svc-name">Замена колодок</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc svc-tire" tabindex="0"><span class="svc-group">Шиномонтаж</span><span class="svc-name">Мойка шин</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Автомойка</span><span class="svc-name">Комплексная мойка</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Автомойка</span><span class="svc-name">Химчистка салона</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Автомойка</span><span class="svc-name">Мойка двигателя</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Автомойка</span><span class="svc-name">Полировка кузова</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Кузовной ремонт</span><span class="svc-name">Восстановление геометрии</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Кузовной ремонт</span><span class="svc-name">Покраска</span><span class="svc-price is-ask">цена по телефону</span></div></div><details class="more"><summary><span class="more-closed">Ещё 7 услуг</span><span class="more-open">Свернуть</span></summary><div class="svc-grid"><div class="svc" tabindex="0"><span class="svc-group">Кузовной ремонт</span><span class="svc-name">Полировка</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Кузовной ремонт</span><span class="svc-name">Ремонт вмятин</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Кузовной ремонт</span><span class="svc-name">Сварка</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Кузовной ремонт</span><span class="svc-name">Кузовной ремонт грузовых автомобилей</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Услуги</span><span class="svc-name">Ремонт ходовой части автомобиля</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Услуги</span><span class="svc-name">Проточка тормозных дисков</span><span class="svc-price is-ask">цена по телефону</span></div><div class="svc" tabindex="0"><span class="svc-group">Услуги</span><span class="svc-name">Замена масла</span><span class="svc-price is-ask">цена по телефону</span></div></div></details><p class="note">Стоимость зависит от машины и размера колёс. Точнее — по телефону <a href="tel:+78312621560">+7 831 262-15-60</a>.</p></div></section>
+<section class="section section-alt" id="praise"><div class="wrap"><p class="eyebrow">Почему к нам</p><h2>За что ценят клиенты</h2><div class="praise"><div class="card"><span class="praise-num">01</span><h3>Чинят, а не меняют</h3><p>Клиенту отремонтировали рулевую рейку, хотя в других местах предлагали только замену.</p></div><div class="card"><span class="praise-num">02</span><h3>Всё по документам</h3><p>После замены ГРМ клиент получил заказ-наряд и забрал старые запчасти.</p></div><div class="card"><span class="praise-num">03</span><h3>Подробно проверяют тормоза</h3><p>Перед дальней поездкой клиенту заменили тормозную жидкость и проверили всю тормозную систему.</p></div></div></div></section>
+<section class="section" id="reviews"><div class="wrap"><p class="eyebrow">Отзывы</p><h2>Что говорят клиенты</h2><div class="reviews"><div class="card rating-card"><strong>4,7</strong><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><span style="display:inline-flex;width:10px;overflow:hidden"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span></span><a href="https://2gis.ru/n_novgorod/firm/70000001088920271/tab/reviews" target="_blank" rel="nofollow noopener">46 оценок в 2ГИС →</a></div><div class="quotes"><div class="card quote"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>Шиномонтаж почти без очередей, записывался по телелефону, в этот же день через 40 минут, позвонили сказали приезжайте.</p><span class="quote-date">6 ноября 2024 · 2ГИС</span></div><div class="card quote"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>Постоянно тут переобуваюсь. Шиномонтаж быстрый, оборудование новое. Балансируют колеса отлично, на трассе руль не бьет. Рекомендую всем коллегам. 🚗</p><span class="quote-date">14 января 2026 · 2ГИС</span></div><div class="card quote"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>Нравится что работают четко по записи. Никаких очередей. Приехал сразу на подъемник. Замена рычагов заняла час. Ценю свое время, поэтому выбираю этот сервис.</p><span class="quote-date">13 февраля 2026 · 2ГИС</span></div><div class="card quote"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>Ремонтировал тут рулевую рейку. В других местах говорили только замена, а тут взялись починить. Сэкономил кучу денег! Машина рулится отлично. Молодцы мужики.</p><span class="quote-date">27 февраля 2026 · 2ГИС</span></div><div class="card quote"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><p>Отличный сервис. Быстро, недорого. Толковые мастера которые знают своё дело!</p><span class="quote-date">30 августа 2026 · 2ГИС</span></div></div></div></div></section>
+<section class="section" id="about"><div class="wrap"><p class="eyebrow">О мастерской</p><h2>Коротко о нас</h2><div class="card about"><p>Помимо ремонта ходовой и замены масла здесь меняют колодки, протачивают тормозные диски, делают кузовной ремонт и покраску. Есть мойка и химчистка салона.</p></div></div></section>
+<section class="section" id="hours"><div class="wrap"><p class="eyebrow">Режим</p><h2>Часы работы</h2><div class="card"><ul class="hours" data-hours="{&quot;mon&quot;:&quot;08:00-20:00&quot;,&quot;tue&quot;:&quot;08:00-20:00&quot;,&quot;wed&quot;:&quot;08:00-20:00&quot;,&quot;thu&quot;:&quot;08:00-20:00&quot;,&quot;fri&quot;:&quot;08:00-20:00&quot;,&quot;sat&quot;:&quot;08:00-20:00&quot;,&quot;sun&quot;:&quot;08:00-20:00&quot;}"><li data-days="mon,tue,wed,thu,fri,sat,sun"><span class="day">Ежедневно</span><span>08:00–20:00</span></li></ul></div></div></section>
+<section class="section section-alt" id="contacts"><div class="wrap"><p class="eyebrow">Как добраться</p><h2>Адрес и связь</h2><div class="contacts"><div><p class="address-big">Народная улица, 41в</p><p class="muted">Московский район, Нижний Новгород</p><p class="contact-label">Телефон</p><div class="phones"><a href="tel:+78312621560">+7 831 262-15-60</a><a href="tel:+79101484200">+7 910 148-42-00</a></div><a class="btn btn-dark" href="https://yandex.ru/maps/?rtext=~56.333802,43.919481&amp;rtt=auto" target="_blank" rel="nofollow noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Построить маршрут</a></div><div class="map"><iframe src="https://yandex.ru/map-widget/v1/?ll=43.919481,56.333802&amp;z=16&amp;pt=43.919481,56.333802,pm2rdm" title="Карта: Техник" loading="lazy" allowfullscreen></iframe></div></div></div></section>
+<section class="section"><div class="wrap"><div class="card cta"><p>Позвоните, опишите, что стучит или не так едет, и договоритесь о времени.</p><a class="btn btn-primary" href="tel:+78312621560"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Позвонить +7 831 262-15-60</a></div></div></section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Демо-концепт. Не официальный сайт. Удалим по первой просьбе.</p>
+    <p>Адрес, телефон, часы, рейтинг, цены и фото взяты из открытой карточки <a href="https://2gis.ru/n_novgorod/firm/70000001088920271" rel="nofollow noopener" target="_blank">2ГИС</a>. Цены не являются публичной офертой — уточняйте по телефону.</p>
+  </div>
+</footer>
+
+<a class="btn btn-primary float-call" href="tel:+78312621560"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Позвонить</a>
+<script>// Floating call button shows up only after the hero's own call button scrolls away.
+(function () {
+  var hero = document.querySelector('.hero .actions');
+  var float = document.querySelector('.float-call');
+  if (!hero || !float || !('IntersectionObserver' in window)) return;
+  float.classList.add('is-hidden');
+  new IntersectionObserver(function (entries) {
+    float.classList.toggle('is-hidden', entries[0].isIntersecting);
+  }).observe(hero);
+})();
+
+// Gallery lightbox: a tap on a photo opens it almost full screen; arrows, swipe, Esc.
+(function () {
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot[data-full]'));
+  if (!shots.length) return;
+  var box = document.createElement('div');
+  box.className = 'lightbox';
+  box.hidden = true;
+  box.innerHTML =
+    '<img alt="">' +
+    '<button class="lb-btn lb-close" type="button" aria-label="Закрыть">×</button>' +
+    (shots.length > 1
+      ? '<button class="lb-btn lb-prev" type="button" aria-label="Предыдущее фото">‹</button>' +
+        '<button class="lb-btn lb-next" type="button" aria-label="Следующее фото">›</button>'
+      : '') +
+    '<div class="lb-count"></div>';
+  document.body.appendChild(box);
+  var img = box.querySelector('img');
+  var count = box.querySelector('.lb-count');
+  var current = 0;
+
+  function show(index) {
+    current = (index + shots.length) % shots.length;
+    img.src = shots[current].getAttribute('data-full');
+    count.textContent = shots.length > 1 ? current + 1 + ' / ' + shots.length : '';
+  }
+  function open(index) {
+    show(index);
+    box.hidden = false;
+    document.body.classList.add('lb-open');
+  }
+  function close() {
+    box.hidden = true;
+    document.body.classList.remove('lb-open');
+  }
+
+  shots.forEach(function (shot, i) {
+    shot.addEventListener('click', function () { open(i); });
+  });
+  box.addEventListener('click', function (e) {
+    if (e.target.classList.contains('lb-prev')) show(current - 1);
+    else if (e.target.classList.contains('lb-next')) show(current + 1);
+    else if (e.target !== img) close();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+  var startX = null;
+  box.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (startX === null) return;
+    var dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
+    startX = null;
+  });
+})();
+
+// "Open until ..." badge and today's row in the hours list, by Moscow time.
+(function () {
+  var holder = document.querySelector('[data-hours]');
+  if (!holder) return;
+  var hours = JSON.parse(holder.getAttribute('data-hours'));
+  var order = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+  var shortNames = { mon: 'пн', tue: 'вт', wed: 'ср', thu: 'чт', fri: 'пт', sat: 'сб', sun: 'вс' };
+
+  function moscowNow() {
+    var parts = new Intl.DateTimeFormat('en-GB', {
+      timeZone: 'Europe/Moscow', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    }).formatToParts(new Date());
+    var map = {};
+    parts.forEach(function (p) { map[p.type] = p.value; });
+    return { day: map.weekday.slice(0, 3).toLowerCase(), minutes: +map.hour * 60 + +map.minute };
+  }
+
+  function parse(value) {
+    if (value === null || value === undefined) return null;
+    if (value === 'closed' || value === '24h') return value;
+    var m = /^(\d\d):(\d\d)-(\d\d):(\d\d)$/.exec(value);
+    if (!m) return null;
+    return { start: +m[1] * 60 + +m[2], end: +m[3] * 60 + +m[4], from: m[1] + ':' + m[2], to: m[3] + ':' + m[4] };
+  }
+
+  var now = moscowNow();
+  var todayIndex = order.indexOf(now.day);
+  if (todayIndex < 0) return;
+
+  document.querySelectorAll('.hours li[data-days]').forEach(function (li) {
+    if (li.getAttribute('data-days').split(',').indexOf(now.day) >= 0) li.classList.add('is-today');
+  });
+
+  var badge = document.querySelector('.badge-status');
+  if (!badge) return;
+
+  function show(text, cls) {
+    badge.textContent = text;
+    badge.classList.add(cls);
+    badge.hidden = false;
+  }
+
+  var today = parse(hours[now.day]);
+  var yesterday = parse(hours[order[(todayIndex + 6) % 7]]);
+  if (today === null) return;
+
+  // A range that ends after midnight, started yesterday.
+  if (yesterday && yesterday.start !== undefined && yesterday.end <= yesterday.start && now.minutes < yesterday.end) {
+    return show('Открыто до ' + yesterday.to, 'is-open');
+  }
+  if (today === '24h') return show('Открыто круглосуточно', 'is-open');
+  if (today !== 'closed') {
+    var overnight = today.end <= today.start;
+    var open = overnight ? now.minutes >= today.start : now.minutes >= today.start && now.minutes < today.end;
+    if (open) {
+      var left = overnight ? today.end + 1440 - now.minutes : today.end - now.minutes;
+      return show((left <= 60 ? 'Скоро закроется · до ' : 'Открыто до ') + today.to, left <= 60 ? 'is-soon' : 'is-open');
+    }
+    if (now.minutes < today.start) return show('Закрыто · откроется в ' + today.from, 'is-closed');
+  }
+  for (var i = 1; i <= 7; i++) {
+    var day = order[(todayIndex + i) % 7];
+    var next = parse(hours[day]);
+    if (next === null) return;
+    if (next === 'closed') continue;
+    var when = i === 1 ? 'завтра' : 'в ' + shortNames[day];
+    return show('Закрыто · откроется ' + when + ' в ' + (next === '24h' ? '00:00' : next.from), 'is-closed');
+  }
+})();
+</script>
+</body>
+</html>
