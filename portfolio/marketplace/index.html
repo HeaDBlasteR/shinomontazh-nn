@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Игровая гарнитура — карточка товара</title>
+  <meta name="description" content="Демо-кейс для маркетплейса. Пять слайдов об игровой гарнитуре.">
+  <link rel="stylesheet" href="style.css?v=slides">
+  <script src="gallery.js?v=headset" defer></script>
+</head>
+<body>
+  <header class="site-header frame">
+    <a href="../index.html" class="back">К портфолио</a>
+    <span class="format">Демо для портфолио</span>
+  </header>
+
+  <main class="frame">
+    <section class="layout" aria-labelledby="gallery-title">
+      <div class="intro">
+        <p class="eyebrow">Дизайн для маркетплейса</p>
+        <h1 id="gallery-title">Игровая <span>гарнитура</span></h1>
+        <p class="intro-copy">Обложка и четыре слайда о деталях гарнитуры.</p>
+        <a class="button" href="#slides">Смотреть слайды</a>
+      </div>
+      <figure class="preview" id="slide-preview" tabindex="-1" aria-labelledby="current-slide">
+        <div class="preview-stage">
+          <a id="enlarge" href="headset/01-cover.jpg" aria-label="Увеличить слайд">
+            <img id="preview-image" src="headset/01-cover.jpg" alt="Обложка. Игровая гарнитура с гибким микрофоном и цветной подсветкой." width="900" height="1200" fetchpriority="high">
+          </a>
+        </div>
+        <figcaption class="preview-caption">
+          <span id="current-slide" aria-live="polite">1 из 5 · Обложка</span>
+          <div class="preview-actions">
+            <div class="arrows" id="slide-navigation" aria-label="Переключение слайдов" role="group" hidden>
+              <button id="slide-prev" type="button" aria-label="Предыдущий слайд">‹</button>
+              <button id="slide-next" type="button" aria-label="Следующий слайд">›</button>
+            </div>
+            <a id="download" href="headset/01-cover.jpg" download>Скачать JPG</a>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="filmstrip-section" id="slides" aria-labelledby="series-title">
+      <header class="section-heading">
+        <h2 id="series-title">Слайды</h2>
+        <span class="format">JPG · 3:4</span>
+      </header>
+      <div class="filmstrip">
+        <a class="thumbnail" href="headset/01-cover.jpg" aria-current="true" data-description="Игровая гарнитура с гибким микрофоном и цветной подсветкой.">
+          <img src="headset/01-cover.jpg" alt="" width="900" height="1200" loading="lazy">
+          <span>Обложка</span>
+        </a>
+        <a class="thumbnail" href="headset/02-rgb.jpg" data-description="Крупный план цветной подсветки на чашке гарнитуры.">
+          <img src="headset/02-rgb.jpg" alt="" width="1200" height="1600" loading="lazy">
+          <span>RGB-подсветка</span>
+        </a>
+        <a class="thumbnail" href="headset/03-mic.jpg" data-description="Микрофон со световым индикатором на гибкой ножке.">
+          <img src="headset/03-mic.jpg" alt="" width="1200" height="1600" loading="lazy">
+          <span>Микрофон</span>
+        </a>
+        <a class="thumbnail" href="headset/04-cushions.jpg" data-description="Крупные мягкие амбушюры гарнитуры.">
+          <img src="headset/04-cushions.jpg" alt="" width="1200" height="1600" loading="lazy">
+          <span>Амбушюры</span>
+        </a>
+        <a class="thumbnail" href="headset/05-band.jpg" data-description="Регулируемая дуга оголовья с мягкой накладкой.">
+          <img src="headset/05-band.jpg" alt="" width="1200" height="1600" loading="lazy">
+          <span>Оголовье</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <dialog id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-top">
+      <span id="lightbox-title">Увеличенный слайд</span>
+      <form method="dialog"><button class="close" type="submit" autofocus>Закрыть</button></form>
+    </div>
+    <img id="lightbox-image" alt="" width="1200" height="1600">
+  </dialog>
+</body>
+</html>

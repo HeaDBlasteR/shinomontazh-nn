@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Пробная форма расчёта для сайта вымышленной мебельной мастерской.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+  <title>Контакты и расчёт · Ровень</title>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="bar">
+    <div class="wrap header">
+      <a class="brand" href="index.html" aria-label="Ровень, главная"><span class="brand-mark" aria-hidden="true"></span>Ровень</a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="projects.html">Проекты</a>
+        <a href="contact.html" aria-current="page">Контакты</a>
+      </nav>
+      <a class="cta outline header-contact" href="#estimate">Запросить расчёт</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap page-intro">
+      <h1>Обсудим проект</h1>
+      <p>Выберите тип мебели и опишите задачу. Форма соберёт предварительное описание проекта для расчёта.</p>
+    </div>
+    <div class="wrap contact-wrap">
+      <aside class="contact-guide">
+        <h2>Что пригодится</h2>
+        <p>Укажите примерные размеры и расскажите, как будете пользоваться мебелью. Для кухни можно добавить список техники, для шкафа — что будет в нём храниться.</p>
+        <img src="assets/measurement-plan.jpg" alt="План помещения, рулетка и ручка на деревянном столе" width="1124" height="750">
+      </aside>
+      <section id="estimate" aria-labelledby="estimate-title" class="form-box">
+        <h2 id="estimate-title">Запрос расчёта</h2>
+        <p id="estimate-note" class="form-note">Это пробная форма. Данные остаются на этой странице.</p>
+        <form aria-labelledby="estimate-title" aria-describedby="estimate-note">
+          <div class="form-grid">
+            <label class="field">
+              Что нужно изготовить
+              <select name="service" required>
+                <option value="">Выберите тип мебели</option>
+                <option value="kitchen">Кухня</option>
+                <option value="storage">Шкаф или гардеробная</option>
+                <option value="furniture">Стол или тумба</option>
+                <option value="other">Другое изделие</option>
+              </select>
+            </label>
+            <label class="field">
+              Размеры
+              <input name="dimensions" placeholder="Например, 280 × 240 см" maxlength="80">
+            </label>
+            <label class="field form-wide">
+              Опишите задачу
+              <textarea name="details" rows="4" required minlength="10" maxlength="600" placeholder="Например, нужна кухня вдоль одной стены, с местом под посудомоечную машину."></textarea>
+              <small>От 10 до 600 символов.</small>
+            </label>
+          </div>
+          <button type="submit" class="cta" disabled>Собрать заявку</button>
+          <noscript><p class="form-note">Для предпросмотра заявки включите JavaScript.</p></noscript>
+          <div id="request-preview" class="preview" tabindex="-1" hidden>
+            <h3>Черновик заявки готов</h3>
+            <p class="request-summary"></p>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Ровень</a>
+        <p>Портфолио-концепт вымышленной мебельной мастерской.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Дополнительное меню">
+        <a href="../index.html">Все демо</a>
+        <a href="credits.html">Источники фотографий</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
+

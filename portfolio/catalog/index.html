@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Демонстрационный каталог инструментов для столярной мастерской. Поиск, фильтры, характеристики и запрос цены.">
+  <title>Верстак — инструменты для мастерской</title>
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Перейти к каталогу</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Верстак</a>
+      <nav aria-label="Разделы сайта">
+        <a href="#catalog">Каталог</a>
+        <a href="#how">Как запросить цену</a>
+      </nav>
+      <a class="all-demos" href="../index.html">Все демо</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="hero-label">Каталог оборудования</p>
+          <h1 id="page-title">Инструменты<br>для мастерской</h1>
+          <p>Всё для точного реза, сборки и чистовой обработки дерева.</p>
+          <a class="button primary" href="#catalog">Подобрать инструмент</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="shell catalog" aria-labelledby="catalog-title" tabindex="-1">
+      <div class="section-head">
+        <div><h2 id="catalog-title">Каталог инструментов</h2><p id="result-count" role="status" aria-atomic="true">Загрузка каталога…</p></div>
+        <label class="sort">Сортировка
+          <select id="sort" aria-label="Сортировка">
+            <option value="featured">По умолчанию</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="name">По названию</option>
+          </select>
+        </label>
+      </div>
+      <div class="controls">
+        <label class="search">
+          <span class="sr-only">Поиск инструмента</span><span class="search-symbol" aria-hidden="true"></span>
+          <input id="search" type="search" placeholder="Поиск по названию или характеристикам" autocomplete="off">
+        </label>
+        <label class="price">Цена до, ₽ <input id="max-price" type="number" min="1" step="1" inputmode="numeric" placeholder="Любая"></label>
+        <label class="stock"><input id="in-stock" type="checkbox"> В наличии</label>
+      </div>
+      <div class="categories" aria-label="Категории" role="group">
+        <button type="button" data-category="all" aria-pressed="true">Все</button>
+        <button type="button" data-category="power" aria-pressed="false">Электроинструмент</button>
+        <button type="button" data-category="hand" aria-pressed="false">Ручной инструмент</button>
+        <button type="button" data-category="accessories" aria-pressed="false">Оснастка</button>
+        <button id="reset-filters" class="text-button" type="button" hidden>Сбросить фильтры</button>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+      <div id="empty" class="empty" hidden>
+        <h3>Инструменты не найдены</h3>
+        <p>Попробуйте сократить запрос или изменить фильтры.</p>
+        <button type="button" class="button primary" id="reset-empty">Сбросить фильтры</button>
+      </div>
+      <noscript><p>Для фильтров и карточек товаров включите JavaScript в браузере.</p></noscript>
+    </section>
+
+    <section class="shell how" id="how" aria-labelledby="how-title" tabindex="-1">
+      <h2 id="how-title">Как запросить цену</h2>
+      <p>Откройте карточку инструмента и нажмите «Запросить цену». Укажите количество и тестовый адрес. Форма проверит данные прямо в браузере и покажет подтверждение.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><span class="footer-brand">Верстак</span><p>Демонстрационный каталог. Бренд, ассортимент и цены вымышлены. <a href="credits.html">Источники фотографий</a></p></div></footer>
+
+  <dialog id="product-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><p id="dialog-type">Характеристики</p><button class="close-dialog" type="button" aria-label="Закрыть карточку">×</button></div>
+    <div id="detail-panel">
+      <img id="detail-photo" class="detail-photo" alt="">
+      <div class="dialog-body">
+        <h2 id="dialog-title" tabindex="-1"></h2>
+        <p id="detail-description"></p>
+        <dl id="detail-specs" class="specs"></dl>
+        <div class="dialog-cta"><strong id="detail-price"></strong><button type="button" id="request-price" class="button primary">Запросить цену</button></div>
+      </div>
+    </div>
+    <div id="request-panel" class="dialog-body" hidden>
+      <h2 id="request-title" tabindex="-1">Запрос цены</h2>
+      <p id="request-product" class="request-product"></p>
+      <form id="request-form">
+        <label>Количество, шт.<input name="quantity" value="1" type="number" min="1" max="1000" required></label>
+        <label>Тестовый e-mail<input name="email" type="email" placeholder="demo@example.com" autocomplete="off" required></label>
+        <p class="demo-note">Демо: данные никуда не отправляются.</p>
+        <div class="request-actions"><button type="button" id="back-detail" class="button secondary">К товару</button><button type="submit" class="button primary">Проверить заявку</button></div>
+      </form>
+    </div>
+    <div id="success-panel" class="dialog-body" hidden>
+      <h2 id="success-title" tabindex="-1">Демо-заявка готова</h2>
+      <p id="success-summary"></p>
+      <p>Форма прошла проверку. Данные не отправлены.</p>
+      <button type="button" id="back-catalog" class="button primary">Вернуться в каталог</button>
+    </div>
+  </dialog>
+
+  <template id="product-template">
+    <article class="product-card">
+      <img class="product-photo" alt="" width="720" height="480" loading="lazy">
+      <div class="product-body">
+        <p class="product-meta"></p>
+        <h3 class="product-name"></h3>
+        <p class="product-highlight"></p>
+        <div class="product-bottom"><strong class="product-price"></strong><button type="button" class="details-button">Подробнее</button></div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
